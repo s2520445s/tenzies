@@ -43,6 +43,9 @@ export default function App()
     return(
         <main>
              {gameWon && <Confetti width={window.innerWidth} height={window.innerHeight} />}
+             <div aria-live="polite" className="sr-only">
+                {gameWon&&<p>Congratulations! You won! Press "new game" to start again</p>}
+             </div>
             <h1 className="title">Tenzies</h1>
             <div className="dice">
                 {diceElements}
